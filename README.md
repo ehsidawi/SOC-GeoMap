@@ -13,7 +13,7 @@ endpoint-geomap/
 ├── fetch_agents.py
 ├── geocode.py
 ├── auto_update.sh
-├── map.html
+├── index.html
 ├── agents.json        # generated
 ├── geo.json           # generated
 ├── systemd/
@@ -38,29 +38,21 @@ geopy==2.4.1
 
 * `fetch_agents.py` → Generic API fetcher
 * `geocode.py` → IP → GeoJSON
-* `map.html` → Dashboard UI
+* `index.html` → Dashboard UI
 * `auto_update.sh` → Automation
 * `systemd/endpoint-geomap.service` → Service
 
-### 6) Make Executable
+### Make Executable
 
 ```bash
 chmod +x fetch_agents.py geocode.py auto_update.sh
 ```
 
-### 7) First Commit
+
+### Clone the repo
 
 ```bash
-git add .
-git commit -m "Initial endpoint geomap dashboard"
-```
-
-### 8) Push to GitHub
-
-```bash
-git branch -M main
-git remote add origin https://github.com/<ORG>/endpoint-geomap.git
-git push -u origin main
+git clone https://github.com/ehsidawi/SentinelOne-GeoMap-Dashboard
 ```
 
 ---
@@ -77,29 +69,29 @@ python3 geocode.py
 python3 -m http.server 8000
 ```
 
-Open: `http://localhost:8000/map.html`
+Open: `http://localhost:8000/index.html`
 
 ---
 
 ## Files
 
-### `fetch_agents.py`
+### fetch_agents.py
 
 Generic API fetcher. Map your platform fields in `extract_agent_data()`.
 
-### `geocode.py`
+### geocode.py
 
 IP geolocation → GeoJSON (`geo.json`). Supports multiple providers.
 
-### `map.html`
+### index.html
 
 Leaflet-based dashboard (filters, search, auto-refresh).
 
-### `auto_update.sh`
+### auto_update.sh
 
 Runs fetch + geocode (cron-friendly).
 
-### `systemd/endpoint-geomap.service`
+### systemd/endpoint-geomap.service
 
 Runs static HTTP server on boot.
 
