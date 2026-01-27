@@ -62,7 +62,7 @@ chmod +x fetch_agents.py geocode.py auto_update.sh
 ### Clone the repo
 
 ```bash
-git clone https://github.com/ehsidawi/SentinelOne-GeoMap-Dashboard
+git clone https://github.com/ehsidawi/SentinelOne-GeoMap-Dashboard.git
 ```
 
 ---
