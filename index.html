@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8" />
+<title>Endpoint GeoMap</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>body,html,#map{height:100%;margin:0}</style>
+</head><body>
+<div id="map"></div>
+<script>
+const map=L.map('map').setView([20,0],2);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+fetch('geo.json').then(r=>r.json()).then(d=>{
+ d.features.forEach(f=>{
+  L.marker([f.geometry.coordinates[1],f.geometry.coordinates[0]])
+   .addTo(map)
+   .bindPopup(f.properties.hostname||'Unknown');
+ });
+});
+</script>
+</body></html>
