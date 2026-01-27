@@ -120,9 +120,7 @@ Runs static HTTP server on boot.
 * Use env vars for tokens
 * Add nginx + HTTPS + basic auth
 * Restrict network access
-
-See `docs/SECURITY.md`.
-
+* 
 ---
 
 ## Supported Platforms
@@ -162,4 +160,4 @@ At this point:
 
 * `agents.json` = normalized endpoint data
 * `geo.json` = GeoJSON for map
-* `map.html` = live dashboard
+* `index.html` = live dashboard
