@@ -1,0 +1,12 @@
+[Unit]
+Description=Endpoint GeoMap Dashboard
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/endpoint-geomap
+ExecStart=/home/ubuntu/endpoint-geomap/venv/bin/python3 -m http.server 8000
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
