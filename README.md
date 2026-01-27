@@ -2,7 +2,7 @@
 
 Generic, platform-agnostic geographic visualization for endpoint security (EDR/XDR).
 
-## Repo Structure
+## Endpoint GeoMap Structure
 
 ```
 endpoint-geomap/
@@ -25,38 +25,6 @@ endpoint-geomap/
 ```
 
 ---
-
-## Build the GitHub Repo (Step-by-Step)
-
-### 1) Initialize Repo
-
-```bash
-mkdir endpoint-geomap && cd endpoint-geomap
-git init
-```
-
-### 2) Create Files
-
-```bash
-mkdir -p docs systemd
-
-touch README.md LICENSE .gitignore requirements.txt \
-      fetch_agents.py geocode.py auto_update.sh map.html \
-      docs/ARCHITECTURE.md docs/PLATFORM_EXAMPLES.md docs/SECURITY.md \
-      systemd/endpoint-geomap.service
-```
-
-### 3) .gitignore
-
-```gitignore
-venv/
-__pycache__/
-*.pyc
-agents.json
-geo.json
-update.log
-.env
-```
 
 ### 4) requirements.txt
 
