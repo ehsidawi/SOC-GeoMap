@@ -36,7 +36,7 @@ endpoint-geomap/
 
 ---
 
-### 4) requirements.txt
+### requirements.txt
 
 ```txt
 requests==2.31.0
@@ -44,7 +44,7 @@ pandas==2.2.0
 geopy==2.4.1
 ```
 
-### 5) Paste Code
+### Paste Code
 
 * `fetch_agents.py` → Generic API fetcher
 * `geocode.py` → IP → GeoJSON
