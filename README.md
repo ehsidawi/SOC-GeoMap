@@ -1,6 +1,11 @@
 # Endpoint GeoMap Dashboard
 ![Static Badge](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![Static Badge](https://img.shields.io/badge/geopy-Required-red)
+![Static Badge](https://img.shields.io/badge/EDR-SentinelOne-purple)
+![Static Badge](https://img.shields.io/badge/EDR-CrowdStrike-orange)
+![Static Badge](https://img.shields.io/badge/EDR-Microsoft%20Defender-blue)
+
+
 
 Generic, platform-agnostic geographic visualization for endpoint security (EDR/XDR).
 
