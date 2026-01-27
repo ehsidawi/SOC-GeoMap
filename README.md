@@ -1,4 +1,5 @@
 # Endpoint GeoMap Dashboard
+![Static Badge](https://img.shields.io/badge/Python-3.9%2B-blue)
 
 Generic, platform-agnostic geographic visualization for endpoint security (EDR/XDR).
 
